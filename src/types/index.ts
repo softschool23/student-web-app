@@ -551,13 +551,13 @@ export interface ResultPreview {
     id: string;
     name: string;
   };
-  summary: {
-    totalScore: number;
-    averageScore: number;
-    position: number;
-    totalStudents: number;
-    subjectsCount: number;
-  };
+  summary?: {
+    totalScore?: number | null;
+    averageScore?: number | null;
+    position?: number | null;
+    totalStudents?: number | null;
+    subjectsCount?: number | null;
+  } | null;
   subjects: ResultSubject[];
   comments: {
     classTeacherComment: string | null;
